@@ -25,3 +25,7 @@ def start_game():
                 break
         except ValueError:
             print("Oops! Please enter a valid number.")
+            
+if __name__ == "__main__":
+    start_game()
+    # end
